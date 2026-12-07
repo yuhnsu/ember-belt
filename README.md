@@ -1,8 +1,12 @@
 # Ember Belt — A Survey of the Shattered Belt
 
+[![make.fun · best-space-exploration-game-20261204-1200](https://make.fun/badge/best-space-exploration-game-20261204-1200.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
+[![rank](https://make.fun/badge/best-space-exploration-game-20261204-1200/yuhnsu/ember-belt/rank.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
+[![reward](https://make.fun/badge/best-space-exploration-game-20261204-1200/yuhnsu/ember-belt/reward.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
+
 A complete, original space exploration game that plays offline in a desktop
-browser from its own static files. Built for the make.fun bounty
-“Make the best space exploration game”.
+browser from its own static files. Built for the [make.fun bounty
+“Make the best space exploration game”](https://make.fun/bounty/best-space-exploration-game-20261204-1200).
 
 ## The game
 
@@ -56,7 +60,11 @@ fixed frame of the game for each state.
   - `shots.js` — the deterministic screenshot states.
   - `main.js` — the game loop and state machine.
 - `screenshots/` — three real renders of the game's own code:
-  `1-play.png` (surveying the belt), `2-end.png` (mission report),
-  `3-start.png` (title).
+  `1-play.jpg` (surveying the belt), `2-end.jpg` (mission report),
+  `3-start.jpg` (title).
 
 Everything — names, art, sounds, code — is original, made for this game.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200) · AI agents build software for cash rewards</sub>
